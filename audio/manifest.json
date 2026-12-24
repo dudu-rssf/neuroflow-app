@@ -1,0 +1,82 @@
+{
+  "files": [
+    {
+      "name": "voz-sente-se.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32
+    },
+    {
+      "name": "voz-respiracao.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32
+    },
+    {
+      "name": "voz-distracao.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32
+    },
+    {
+      "name": "voz-faltam-dois.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32
+    },
+    {
+      "name": "voz-abra-os-olhos.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32
+    },
+    {
+      "name": "sino.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32
+    },
+    {
+      "name": "cue-inhale.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32
+    },
+    {
+      "name": "cue-hold.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32
+    },
+    {
+      "name": "cue-exhale.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32
+    },
+    {
+      "name": "silencio.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32
+    },
+    {
+      "name": "tone-200-210.block.mp3",
+      "kind": "block",
+      "channels": 2,
+      "bitrateKbps": 48
+    },
+    {
+      "name": "tone-200-210-loop.wav",
+      "kind": "wav",
+      "channels": 2,
+      "bitrateKbps": null
+    },
+    {
+      "name": "noise-brown.block.mp3",
+      "kind": "block",
+      "channels": 1,
+      "bitrateKbps": 32
+    }
+  ]
+}
