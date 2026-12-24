@@ -4,31 +4,421 @@
       "name": "voz-sente-se.mp3",
       "kind": "clip",
       "channels": 1,
-      "bitrateKbps": 32
+      "bitrateKbps": 32,
+      "text": "Sente-se confortavelmente e feche os olhos."
     },
     {
       "name": "voz-respiracao.mp3",
       "kind": "clip",
       "channels": 1,
-      "bitrateKbps": 32
+      "bitrateKbps": 32,
+      "text": "Leve a atenção para a respiração."
     },
     {
       "name": "voz-distracao.mp3",
       "kind": "clip",
       "channels": 1,
-      "bitrateKbps": 32
+      "bitrateKbps": 32,
+      "text": "Se a mente se distrair, volte com calma para a respiração."
     },
     {
       "name": "voz-faltam-dois.mp3",
       "kind": "clip",
       "channels": 1,
-      "bitrateKbps": 32
+      "bitrateKbps": 32,
+      "text": "Faltam dois minutos."
     },
     {
       "name": "voz-abra-os-olhos.mp3",
       "kind": "clip",
       "channels": 1,
-      "bitrateKbps": 32
+      "bitrateKbps": 32,
+      "text": "Abra os olhos devagar."
+    },
+    {
+      "name": "g-scan-corporal-0.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Feche os olhos. Sinta o peso do corpo contra a superfície."
+    },
+    {
+      "name": "g-scan-corporal-1.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Leve a atenção aos pés. Sem julgar, apenas observe."
+    },
+    {
+      "name": "g-scan-corporal-2.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Solte os pés. Sinta-os pesados e relaxados."
+    },
+    {
+      "name": "g-scan-corporal-3.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Suba para as pernas. Tensão? Apenas respire e solte."
+    },
+    {
+      "name": "g-scan-corporal-4.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Agora o abdômen. Deixe a respiração mover essa região suavemente."
+    },
+    {
+      "name": "g-scan-corporal-5.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ombros. Muita tensão acumulada aqui. Solte-os para baixo."
+    },
+    {
+      "name": "g-scan-corporal-6.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Mãos e braços. Pesados, em repouso."
+    },
+    {
+      "name": "g-scan-corporal-7.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Pescoço e mandíbula. Afaste os dentes. Solte a língua."
+    },
+    {
+      "name": "g-scan-corporal-8.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Rosto. Testa, sobrancelhas, ao redor dos olhos. Suavize."
+    },
+    {
+      "name": "g-scan-corporal-9.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Agora o corpo inteiro relaxado. Permaneça."
+    },
+    {
+      "name": "g-scan-corporal-10.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Quando estiver pronto, respire fundo e abra os olhos lentamente."
+    },
+    {
+      "name": "g-respiracao-ancora-0.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "A ansiedade é apenas energia. Vamos ancorá-la na respiração."
+    },
+    {
+      "name": "g-respiracao-ancora-1.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Inspire pelo nariz por quatro. Segure sete. Expire oito pela boca."
+    },
+    {
+      "name": "g-respiracao-ancora-2.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Deixe o ritmo se estabelecer. Sem pressa, sem esforço."
+    },
+    {
+      "name": "g-respiracao-ancora-3.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Se vier um pensamento, observe e volte à respiração. É assim que se treina."
+    },
+    {
+      "name": "g-respiracao-ancora-4.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Cada expiração longa sinaliza calma ao corpo. Confie no processo."
+    },
+    {
+      "name": "g-respiracao-ancora-5.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Você está seguro neste momento. Tudo passa."
+    },
+    {
+      "name": "g-respiracao-ancora-6.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Respire fundo e volte suavemente."
+    },
+    {
+      "name": "g-sono-profundo-0.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Esta sessão é para o sono. Se adormecer, perfeito."
+    },
+    {
+      "name": "g-sono-profundo-1.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Respire 4-7-8. Cada ciclo te leva mais fundo."
+    },
+    {
+      "name": "g-sono-profundo-2.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Solte o dia. Tudo ficou para trás. Só existe agora."
+    },
+    {
+      "name": "g-sono-profundo-3.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Pense no corpo afundando no colchão. Pesado. Em repouso."
+    },
+    {
+      "name": "g-sono-profundo-4.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Sem esforço para dormir — apenas permita. O sono vem quando soltamos."
+    },
+    {
+      "name": "g-sono-profundo-5.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Respiração cada vez mais lenta. Mais lenta."
+    },
+    {
+      "name": "g-sono-profundo-6.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Pense em algo escuro e calmo. Uma noite silenciosa."
+    },
+    {
+      "name": "g-sono-profundo-7.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Continue sozinho, se quiser. Ou deixe-se dormir agora."
+    },
+    {
+      "name": "g-foco-claro-0.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Vamos treinar foco. Trate cada distração como um retorno, não fracasso."
+    },
+    {
+      "name": "g-foco-claro-1.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Respiração 5-5. Suave, rítmica."
+    },
+    {
+      "name": "g-foco-claro-2.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Fixe a atenção num ponto à sua frente, de olhos abertos ou fechados. Apenas observe. Não descreva, não julgue."
+    },
+    {
+      "name": "g-foco-claro-3.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Quando a mente fugir — e vai — reconheça e volte. Esse é o treino."
+    },
+    {
+      "name": "g-foco-claro-4.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "O objeto é simples. A simplicidade fortalece a atenção."
+    },
+    {
+      "name": "g-foco-claro-5.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Permaneça. Silêncio e clareza são a mesma coisa."
+    },
+    {
+      "name": "g-foco-claro-6.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Termine com uma respiração funda. Leve esse foco ao próximo."
+    },
+    {
+      "name": "g-auto-compaixao-0.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Respire. E lembre-se: você também merece gentileza."
+    },
+    {
+      "name": "g-auto-compaixao-1.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Pense em algo difícil que você carrega. Apenas reconheça. Sem julgar."
+    },
+    {
+      "name": "g-auto-compaixao-2.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Diga a si mesmo: isto é um momento de dificuldade. Momentos difíceis fazem parte da vida."
+    },
+    {
+      "name": "g-auto-compaixao-3.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Coloque a mão no peito, se quiser. Sinta o calor."
+    },
+    {
+      "name": "g-auto-compaixao-4.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Repita: que eu seja gentil comigo. Que eu me dê o que preciso."
+    },
+    {
+      "name": "g-auto-compaixao-5.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Solte a autocrítica. Ela não te protege — só te cansa."
+    },
+    {
+      "name": "g-auto-compaixao-6.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Imagine-se com a mesma ternura que teria com um amigo."
+    },
+    {
+      "name": "g-auto-compaixao-7.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Permaneça nesse lugar de bondade."
+    },
+    {
+      "name": "g-auto-compaixao-8.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Respire e traga essa gentileza ao restante do dia."
+    },
+    {
+      "name": "g-gratidao-0.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "A gratidão acalma a mente. Vamos cultivá-la."
+    },
+    {
+      "name": "g-gratidao-1.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Pense em três coisas simples que estão bem agora. Pequenas."
+    },
+    {
+      "name": "g-gratidao-2.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "A primeira. Sinta o que ela te dá."
+    },
+    {
+      "name": "g-gratidao-3.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "A segunda. A presença dela na sua vida."
+    },
+    {
+      "name": "g-gratidao-4.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "A terceira. O conforto, por menor que seja."
+    },
+    {
+      "name": "g-gratidao-5.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Agora pense em alguém importante. Silenciosamente, agradeça."
+    },
+    {
+      "name": "g-gratidao-6.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Note como o corpo fica mais leve ao reconhecer o bem."
+    },
+    {
+      "name": "g-gratidao-7.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Leve esse estado ao próximo momento."
+    },
+    {
+      "name": "g-pausa-curta-0.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Pausa curta. Feche os olhos e respire em caixa."
+    },
+    {
+      "name": "g-pausa-curta-1.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Solta os ombros. Solta a mandíbula."
+    },
+    {
+      "name": "g-pausa-curta-2.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Tudo pode esperar três minutos."
+    },
+    {
+      "name": "g-pausa-curta-3.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Volte à respiração. Aquiete-se."
+    },
+    {
+      "name": "g-pausa-curta-4.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "De volta, leve a calma consigo."
     },
     {
       "name": "sino.mp3",
@@ -50,6 +440,12 @@
     },
     {
       "name": "cue-exhale.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32
+    },
+    {
+      "name": "toque.mp3",
       "kind": "clip",
       "channels": 1,
       "bitrateKbps": 32
