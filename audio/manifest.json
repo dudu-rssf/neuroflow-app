@@ -421,6 +421,846 @@
       "text": "De volta, leve a calma consigo."
     },
     {
+      "name": "m-r-leite.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Compre dois litros de leite."
+    },
+    {
+      "name": "m-r-remedio.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Passe na farmácia e pegue o remédio da sua avó."
+    },
+    {
+      "name": "m-r-marta.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ligue para a Marta depois das cinco."
+    },
+    {
+      "name": "m-r-guarda-chuva.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Leve o guarda-chuva azul."
+    },
+    {
+      "name": "m-r-livro.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Devolva o livro da biblioteca até sexta."
+    },
+    {
+      "name": "m-r-relatorio.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Mande o relatório para o Paulo."
+    },
+    {
+      "name": "m-r-luz.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Pague a conta de luz amanhã."
+    },
+    {
+      "name": "m-r-plantas.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Regue as plantas da varanda."
+    },
+    {
+      "name": "m-r-lixo.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Tire o lixo reciclável."
+    },
+    {
+      "name": "m-r-pilhas.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Compre pilhas para o controle remoto."
+    },
+    {
+      "name": "m-r-dentista.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Marque o dentista para terça."
+    },
+    {
+      "name": "m-r-encomenda.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Busque a encomenda na portaria."
+    },
+    {
+      "name": "m-r-camisa.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Lave a camisa branca."
+    },
+    {
+      "name": "m-r-foto.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Envie a foto para a sua mãe."
+    },
+    {
+      "name": "m-r-gasolina.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Coloque gasolina antes de viajar."
+    },
+    {
+      "name": "m-r-presente.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Compre um presente para o aniversário do Lucas."
+    },
+    {
+      "name": "m-r-cachorro.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Leve o cachorro para passear às sete."
+    },
+    {
+      "name": "m-r-ingresso.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Imprima o ingresso do show."
+    },
+    {
+      "name": "m-r-lampada.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Troque a lâmpada da cozinha."
+    },
+    {
+      "name": "m-r-email.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Responda o e-mail da Carla."
+    },
+    {
+      "name": "m-r-bicicleta.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Agende a revisão da bicicleta."
+    },
+    {
+      "name": "m-r-ovos.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Compre seis ovos."
+    },
+    {
+      "name": "m-r-revista.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Cancele a assinatura da revista."
+    },
+    {
+      "name": "m-r-chaves.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Pegue as chaves com o vizinho."
+    },
+    {
+      "name": "m-r-feijao.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ponha o feijão de molho à noite."
+    },
+    {
+      "name": "m-r-casaco.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Leve o casaco preto para a lavanderia."
+    },
+    {
+      "name": "m-r-reserva.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Confirme a reserva do restaurante para as oito."
+    },
+    {
+      "name": "m-r-pao.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Compre pão integral."
+    },
+    {
+      "name": "m-r-diego.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Avise o Diego que a reunião mudou."
+    },
+    {
+      "name": "m-r-roupas.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Separe as roupas para doação."
+    },
+    {
+      "name": "m-r-aluguel.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Pague o aluguel até o dia dez."
+    },
+    {
+      "name": "m-r-racao.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Compre ração para o gato."
+    },
+    {
+      "name": "m-r-garrafa.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Leve a garrafa de água para a academia."
+    },
+    {
+      "name": "m-r-banco.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ligue para o banco antes do almoço."
+    },
+    {
+      "name": "m-r-carregador.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Compre um carregador de celular."
+    },
+    {
+      "name": "m-r-contrato.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Assine o contrato e devolva ao Renato."
+    },
+    {
+      "name": "m-r-limoes.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Compre três limões."
+    },
+    {
+      "name": "m-r-caderno.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Compre um caderno de capa verde."
+    },
+    {
+      "name": "m-r-oculista.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Marque o oculista para quinta."
+    },
+    {
+      "name": "m-r-pizza.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Peça a pizza de calabresa."
+    },
+    {
+      "name": "m-r-julia.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Lembre a Júlia da festa de sábado."
+    },
+    {
+      "name": "m-r-fita.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Compre fita adesiva para a mudança."
+    },
+    {
+      "name": "m-p-rafael.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Este é o Rafael."
+    },
+    {
+      "name": "m-p-bruno.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Este é o Bruno."
+    },
+    {
+      "name": "m-p-thiago.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Este é o Thiago."
+    },
+    {
+      "name": "m-p-gustavo.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Este é o Gustavo."
+    },
+    {
+      "name": "m-p-felipe.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Este é o Felipe."
+    },
+    {
+      "name": "m-p-rodrigo.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Este é o Rodrigo."
+    },
+    {
+      "name": "m-p-leonardo.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Este é o Leonardo."
+    },
+    {
+      "name": "m-p-marcelo.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Este é o Marcelo."
+    },
+    {
+      "name": "m-p-fabio.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Este é o Fábio."
+    },
+    {
+      "name": "m-p-vinicius.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Este é o Vinícius."
+    },
+    {
+      "name": "m-p-henrique.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Este é o Henrique."
+    },
+    {
+      "name": "m-p-caio.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Este é o Caio."
+    },
+    {
+      "name": "m-p-andre.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Este é o André."
+    },
+    {
+      "name": "m-p-sergio.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Este é o Sérgio."
+    },
+    {
+      "name": "m-p-otavio.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Este é o Otávio."
+    },
+    {
+      "name": "m-p-ricardo.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Este é o Ricardo."
+    },
+    {
+      "name": "m-p-heitor.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Este é o Heitor."
+    },
+    {
+      "name": "m-p-wagner.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Este é o Wagner."
+    },
+    {
+      "name": "m-p-daniel.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Este é o Daniel."
+    },
+    {
+      "name": "m-p-murilo.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Este é o Murilo."
+    },
+    {
+      "name": "m-p-marta.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Esta é a Marta."
+    },
+    {
+      "name": "m-p-camila.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Esta é a Camila."
+    },
+    {
+      "name": "m-p-juliana.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Esta é a Juliana."
+    },
+    {
+      "name": "m-p-patricia.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Esta é a Patrícia."
+    },
+    {
+      "name": "m-p-fernanda.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Esta é a Fernanda."
+    },
+    {
+      "name": "m-p-beatriz.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Esta é a Beatriz."
+    },
+    {
+      "name": "m-p-larissa.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Esta é a Larissa."
+    },
+    {
+      "name": "m-p-vanessa.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Esta é a Vanessa."
+    },
+    {
+      "name": "m-p-gabriela.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Esta é a Gabriela."
+    },
+    {
+      "name": "m-p-helena.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Esta é a Helena."
+    },
+    {
+      "name": "m-p-bianca.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Esta é a Bianca."
+    },
+    {
+      "name": "m-p-leticia.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Esta é a Letícia."
+    },
+    {
+      "name": "m-p-debora.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Esta é a Débora."
+    },
+    {
+      "name": "m-p-simone.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Esta é a Simone."
+    },
+    {
+      "name": "m-p-tatiana.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Esta é a Tatiana."
+    },
+    {
+      "name": "m-p-priscila.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Esta é a Priscila."
+    },
+    {
+      "name": "m-p-aline.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Esta é a Aline."
+    },
+    {
+      "name": "m-p-cecilia.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Esta é a Cecília."
+    },
+    {
+      "name": "m-p-rosana.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Esta é a Rosana."
+    },
+    {
+      "name": "m-p-yasmin.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Esta é a Yasmin."
+    },
+    {
+      "name": "m-d-dentista-m.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ele é dentista."
+    },
+    {
+      "name": "m-d-dentista-f.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ela é dentista."
+    },
+    {
+      "name": "m-d-jornalista-m.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ele é jornalista."
+    },
+    {
+      "name": "m-d-jornalista-f.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ela é jornalista."
+    },
+    {
+      "name": "m-d-pianista-m.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ele é pianista."
+    },
+    {
+      "name": "m-d-pianista-f.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ela é pianista."
+    },
+    {
+      "name": "m-d-economista-m.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ele é economista."
+    },
+    {
+      "name": "m-d-economista-f.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ela é economista."
+    },
+    {
+      "name": "m-d-motorista-m.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ele é motorista."
+    },
+    {
+      "name": "m-d-motorista-f.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ela é motorista."
+    },
+    {
+      "name": "m-d-florista-m.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ele é florista."
+    },
+    {
+      "name": "m-d-florista-f.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ela é florista."
+    },
+    {
+      "name": "m-d-fisioterapeuta-m.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ele é fisioterapeuta."
+    },
+    {
+      "name": "m-d-fisioterapeuta-f.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ela é fisioterapeuta."
+    },
+    {
+      "name": "m-d-atleta-m.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ele é atleta."
+    },
+    {
+      "name": "m-d-atleta-f.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ela é atleta."
+    },
+    {
+      "name": "m-d-policial-m.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ele é policial."
+    },
+    {
+      "name": "m-d-policial-f.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ela é policial."
+    },
+    {
+      "name": "m-d-estudante-m.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ele é estudante."
+    },
+    {
+      "name": "m-d-estudante-f.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ela é estudante."
+    },
+    {
+      "name": "m-d-gerente-m.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ele é gerente."
+    },
+    {
+      "name": "m-d-gerente-f.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ela é gerente."
+    },
+    {
+      "name": "m-d-interprete-m.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ele é intérprete."
+    },
+    {
+      "name": "m-d-interprete-f.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ela é intérprete."
+    },
+    {
+      "name": "m-d-artista-m.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ele é artista."
+    },
+    {
+      "name": "m-d-artista-f.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ela é artista."
+    },
+    {
+      "name": "m-d-cientista-m.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ele é cientista."
+    },
+    {
+      "name": "m-d-cientista-f.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ela é cientista."
+    },
+    {
+      "name": "m-d-recepcionista-m.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ele é recepcionista."
+    },
+    {
+      "name": "m-d-recepcionista-f.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ela é recepcionista."
+    },
+    {
+      "name": "m-d-nutricionista-m.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ele é nutricionista."
+    },
+    {
+      "name": "m-d-nutricionista-f.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ela é nutricionista."
+    },
+    {
+      "name": "m-d-violinista-m.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ele é violinista."
+    },
+    {
+      "name": "m-d-violinista-f.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ela é violinista."
+    },
+    {
+      "name": "m-d-surfista-m.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ele é surfista."
+    },
+    {
+      "name": "m-d-surfista-f.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ela é surfista."
+    },
+    {
+      "name": "m-d-paisagista-m.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ele é paisagista."
+    },
+    {
+      "name": "m-d-paisagista-f.mp3",
+      "kind": "clip",
+      "channels": 1,
+      "bitrateKbps": 32,
+      "text": "Ela é paisagista."
+    },
+    {
       "name": "sino.mp3",
       "kind": "clip",
       "channels": 1,
